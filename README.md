@@ -75,3 +75,4 @@ Yes. The sequencer clock source can be set to host tempo or internal, and host m
 Fxpansion and Strobe are trademarks of FXpansion Audio UK Ltd. Windows is a trademark of Microsoft Corporation. Version numbers and release dates listed here describe the Windows builds only and may differ from releases for other platforms.
 
 <!-- m:c225621235 -->
+
